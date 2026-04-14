@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Throw Dicer</title>
+    <link rel="stylesheet" href="/src/styles.css">
+  </head>
+  <body>
+    <div id="ui-container">
+      <div id="score-board">Mantén Click Izquierdo o Espacio para cargar fuerza</div>
+      <div id="throw-counter">Tiradas: 0 / 5<br>Total: 0</div>
+    </div>
+    
+    <div id="power-container">
+        <div id="power-bar"></div>
+    </div>
+
+    <div id="game-over-screen">
+        <h1>¡Partida Terminada!</h1>
+        <p id="final-score-text">Puntuación Total: 0</p>
+        <button id="restart-btn">Volver a Jugar</button>
+    </div>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

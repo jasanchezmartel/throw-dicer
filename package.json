@@ -1,0 +1,27 @@
+{
+  "name": "throw-dicer",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc && vite build",
+        "preview": "vite preview",
+        "test": "vitest",
+        "lint": "eslint src"
+    },
+    "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "@types/three": "^0.183.1",
+    "eslint": "^10.2.0",
+    "jsdom": "^29.0.2",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.58.2",
+    "vite": "^8.0.4",
+    "vitest": "^4.1.4"
+  },
+  "dependencies": {
+    "three": "^0.183.2"
+  }
+}
